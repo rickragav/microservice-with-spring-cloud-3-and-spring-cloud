@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.product-composite-service" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.product-composite-service.main" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.product-composite-service.test" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.product-service" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.product-service.main" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.product-service.test" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.recommendation-service" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.recommendation-service.main" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.recommendation-service.test" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.review-service" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.review-service.main" options="-parameters" />
+      <module name="microservice-with-spring-cloud-3-and-spring-cloud.microservices.review-service.test" options="-parameters" />
+      <module name="product-service" options="-parameters" />
+      <module name="product-service.main" options="-parameters" />
+      <module name="product-service.test" options="-parameters" />
+    </option>
+  </component>
+</project>
